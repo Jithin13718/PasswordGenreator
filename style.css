@@ -1,0 +1,64 @@
+#heading-highlight{
+    color: #10B981;
+}
+body{
+    margin:0px;
+    padding:30px;
+    text-align:center;
+    margin:30px;
+    color:white;
+    background:#1F2937;
+    font-weight:bold;
+    font-family: "Inter", sans-serif;
+}
+h1{
+    font-size:40px;
+    font-weight:800;
+    margin: 0 0 8px;
+}
+.subtitle{
+    font-weight:400;
+}
+.container{
+    max-width:620px;
+    margin:60px auto;
+}
+#bor{
+    border-bottom:2px solid white;
+    display:block;
+    margin: 10px auto;
+}
+.btnn{
+    width:200px;
+    flex: 1;
+    height: 34px;
+    background: #273549;
+    color: #55F991;
+    font-family: "Courier New", monospace;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#pass-btn:hover {
+    background: #0e9f6e;
+}
+#passes{
+    display:flex;
+    gap:32px;
+}
+/* #pass{
+    display:flex;
+    justify-content:space-around;
+} */
+
+#pass-btn{
+   background: #10B981;
+    color: white;
+    font-family: inherit;   /* buttons don't inherit fonts by default! */
+    font-size: 16px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
