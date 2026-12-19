@@ -27,6 +27,5 @@ function copyPassword(btnn){
         }, 1000)
     })
 } 
-pone.addEventListener("click",())
 pone.addEventListener("click", () => copyPassword(pone))
 ptwo.addEventListener("click", () => copyPassword(ptwo))
